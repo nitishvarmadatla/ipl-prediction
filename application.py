@@ -7,7 +7,7 @@ app = Flask(__name__)
 # Load model and encoder
 forest = joblib.load('forest_model.pkl')
 columnTransformer = joblib.load('encoder.pkl')
-git
+
 
 def predict_score(venue, batting_team, bowling_team, runs, wickets, overs,
                   model=forest, encoder=columnTransformer):
