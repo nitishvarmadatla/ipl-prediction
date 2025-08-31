@@ -1,0 +1,131 @@
+/* Global body styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #000000, #1c1c1c);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container to center card */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card design */
+.card {
+    width: 90%;
+    max-width: 400px;
+    background-color: #1f1f1f;
+    color: #f1f1f1;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+    animation: fadeIn 0.6s ease;
+    text-align: center;
+}
+
+/* Note at the top of the card */
+.note {
+    background-color: #2b2b2b;
+    color: #ffd700;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card title */
+.card h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #00bcd4;
+}
+
+/* Form layout */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+/* Form labels */
+form label {
+    font-weight: 600;
+    color: #ccc;
+}
+
+/* Form inputs */
+form input {
+    padding: 10px;
+    background-color: #2e2e2e;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+form input:focus {
+    border-color: #4CAF50;
+    background-color: #3a3a3a;
+}
+
+/* Submit button */
+button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.2s;
+}
+
+button:hover {
+    background-color: #45a049;
+    transform: scale(1.03);
+}
+
+/* Result display */
+.result {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.result.success {
+    background-color: #2e7d32;
+    color: #a5d6a7;
+}
+
+.result.error {
+    background-color: #c62828;
+    color: #f8bbd0;
+}
+

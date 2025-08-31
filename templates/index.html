@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IPL Score Predictor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+
+      <!-- Important note about overs -->
+      <div class="note">Note: Overs should be minimum 5.0</div>
+
+      <h2>🏏 IPL Score Predictor</h2>
+
+      <form method="POST">
+        <label for="venue">Venue</label>
+        <input type="text" name="venue" id="venue" placeholder="e.g. M Chinnaswamy Stadium" required>
+
+        <label for="batting_team">Batting Team</label>
+        <input type="text" name="batting_team" id="batting_team" placeholder="e.g. Kolkata Knight Riders" required>
+
+        <label for="bowling_team">Bowling Team</label>
+        <input type="text" name="bowling_team" id="bowling_team" placeholder="e.g. Royal Challengers Bangalore" required>
+
+        <label for="runs">Current Runs</label>
+        <input type="number" name="runs" id="runs" required>
+
+        <label for="wickets">Wickets Fallen</label>
+        <input type="number" name="wickets" id="wickets" required>
+
+        <label for="overs">Overs</label>
+        <input type="text" name="overs" id="overs" placeholder="e.g. 10.2" required>
+
+        <button type="submit">Predict</button>
+      </form>
+
+      {% if prediction %}
+      <div class="result success">
+        Predicted Final Score: {{ prediction }}
+      </div>
+      {% endif %}
+
+    </div>
+  </div>
+</body>
+</html>
